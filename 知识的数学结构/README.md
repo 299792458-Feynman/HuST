@@ -274,8 +274,8 @@ f:X\longrightarrow Y
 
 ```math
 \begin{array}{ccc}
-X&\xrightarrow{f}&X\\
-\downarrow o&&\downarrow o\\
+X&\xrightarrow{f}&X\\[0pt]
+\downarrow o&&\downarrow o\\[0pt]
 Y&\xrightarrow{\bar f}&Y
 \end{array}
 ```
@@ -307,8 +307,8 @@ o(f(x))\neq o(f(y))
 ```math
 \begin{aligned}
 o(f(x))
-&=\bar f(o(x))\\
-&=\bar f(o(y))\\
+&=\bar f(o(x))\\[0pt]
+&=\bar f(o(y))\\[0pt]
 &=o(f(y))
 \end{aligned}
 ```
@@ -520,7 +520,7 @@ f:A\longrightarrow B
 ```math
 \boxed{
 C_s(f)=
-\inf_{\substack{f=f_n\circ\cdots\circ f_1\\
+\inf_{\substack{f=f_n\circ\cdots\circ f_1\\[0pt]
 f_i\in\mathcal B_s}}
 \sum_{i=1}^nc_s(f_i)
 }
@@ -668,8 +668,8 @@ d_H(X,X)=H(X\mid X)=0
 ```math
 \begin{aligned}
 H(Z\mid X)
-&\leq H(Y,Z\mid X)\\
-&=H(Y\mid X)+H(Z\mid X,Y)\\
+&\leq H(Y,Z\mid X)\\[0pt]
+&=H(Y\mid X)+H(Z\mid X,Y)\\[0pt]
 &\leq H(Y\mid X)+H(Z\mid Y)
 \end{aligned}
 ```
@@ -737,7 +737,7 @@ H(L_i\mid L_{i+1})=0
 ```math
 \begin{aligned}
 d_H(L_i,L_{i+1})
-&=H(L_{i+1}\mid L_i)\\
+&=H(L_{i+1}\mid L_i)\\[0pt]
 &=H(L_{i+1})-H(L_i)
 \end{aligned}
 ```
@@ -790,8 +790,8 @@ H(Y\mid X)=0
 ```math
 \boxed{
 \begin{aligned}
-d_H(X,Y)&=\text{缺少多少信息}\\
-d_s(X,Y)&=\text{需要多少推理成本}\\
+d_H(X,Y)&=\text{缺少多少信息}\\[0pt]
+d_s(X,Y)&=\text{需要多少推理成本}\\[0pt]
 D(s,t)&=\text{需要多少学习投入}
 \end{aligned}
 }
@@ -854,11 +854,11 @@ s_0\xrightarrow{a_1}s_1
 \boxed{
 \begin{aligned}
 \min_{\pi}\quad&
-\sum_{i=0}^{n-1}L(s_i,a_i)\\
+\sum_{i=0}^{n-1}L(s_i,a_i)\\[0pt]
 \mathrm{s.t.}\quad&
-s_{i+1}=F(s_i,a_i)\\
-&\Delta H_i\leq M_i\\
-&\mathrm{Dispersion}_i\leq D_{\max}\\
+s_{i+1}=F(s_i,a_i)\\[0pt]
+&\Delta H_i\leq M_i\\[0pt]
+&\mathrm{Dispersion}_i\leq D_{\max}\\[0pt]
 &s_n\in\mathcal S_{\mathrm{goal}}
 \end{aligned}
 }

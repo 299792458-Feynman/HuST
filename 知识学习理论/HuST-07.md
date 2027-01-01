@@ -127,7 +127,7 @@ V=8 I(Y;Z\mid W)+Ns-c(k-1).
 ```math
 A_K(q)=
 \begin{cases}
-\varnothing & q\in K,\\
+\varnothing & q\in K,\\[0pt]
 \{q\}\cup\bigcup_{p\in P(q)}A_K(p) & q\notin K .
 \end{cases}
 ```
