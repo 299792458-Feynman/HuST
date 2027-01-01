@@ -8,7 +8,9 @@
 
 - [知识结构可重构性](../知识结构可重构性/实验/README.md)　使用该页独立的还原脚本处理分卷数据、程序与排版文件。
 
-以下七组实验使用本页脚本。
+以下八组实验使用本页脚本。
+
+- [推理成本 · 知识分层与推理成本](../知识分层与推理成本/实验/README.md)　使用编号 `推理成本`。
 
 - [本次 · 知识几何与成本重构](../知识几何与成本重构/实验/README.md)
 - [02-动态响应](../知识学习理论/实验/02-动态响应/README.md)
@@ -26,7 +28,7 @@
 python restore.py 本次
 ```
 
-将“本次”换成 02 至 07 之一可还原对应的单个历史项目。第一次运行也可使用 `python restore.py all` 一次还原全部项目。04 的矩阵需要 NumPy。07 优先读取本地 Git 历史，缺少对象时从对应提交下载原始 HTML 并核验文件标识。其他还原过程均可离线进行。运行各实验所需环境见相应说明。
+将“本次”换成“推理成本”或 02 至 07 之一可还原对应的单个历史项目。第一次运行也可使用 `python restore.py all` 一次还原本页脚本支持的全部项目。04 的矩阵需要 NumPy。07 优先读取本地 Git 历史，缺少对象时从对应提交下载原始 HTML 并核验文件标识。其他还原过程均可离线进行。运行各实验所需环境见相应说明。
 
 ## 还原脚本
 
@@ -39,6 +41,7 @@ root=Path(__file__).resolve().parent
 selected=sys.argv[1:] or ['本次']
 packs=list(root.glob('知识学习理论/实验/*/README.md'))+[root/'知识几何与成本重构/实验/README.md']
 available={'本次' if p.parent.name=='实验' else p.parent.name[:2]:p.parent for p in packs}
+available['推理成本']=root/'知识分层与推理成本/实验'
 if selected==['all']:
     selected=sorted(available)
 if not set(selected)<=set(available):
