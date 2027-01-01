@@ -450,8 +450,7 @@ $`\pi`$ 是策略，$`T_t`$ 是第 $`t`$ 次行动的时间，$`N`$ 是行动总
 
 ```math
 \begin{aligned}
-\sigma(x+y)&=3-2\sqrt{2}=\sigma(x)+\sigma(y),\\
-\sigma(xy)&=4-3\sqrt{2}=\sigma(x)\sigma(y).
+\sigma(x+y)&=3-2\sqrt{2}=\sigma(x)+\sigma(y),\\ \sigma(xy)&=4-3\sqrt{2}=\sigma(x)\sigma(y).
 \end{aligned}
 ```
 

@@ -39,8 +39,7 @@
 
 ```math
 \begin{aligned}
-\sigma(x+y)&=3-2\sqrt{2}=\sigma(x)+\sigma(y),\\
-\sigma(xy)&=4-3\sqrt{2}=\sigma(x)\sigma(y).
+\sigma(x+y)&=3-2\sqrt{2}=\sigma(x)+\sigma(y),\\ \sigma(xy)&=4-3\sqrt{2}=\sigma(x)\sigma(y).
 \end{aligned}
 ```
 
