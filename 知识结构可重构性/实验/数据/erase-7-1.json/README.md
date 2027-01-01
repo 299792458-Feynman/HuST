@@ -36,7 +36,7 @@
 
 <!-- hust-inverse {"name": "data/erase-7-1.json", "sha256": "c68de398c0d009c1fd734ddf1d12037b0eb1266c6e3225d71a165cf5e5e1277f", "parts": 23, "part": 0} -->
 
-```json
+```text
 {
   "reps": [
   "u",

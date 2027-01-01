@@ -6,7 +6,7 @@
 
 <!-- hust-inverse {"name": "data/minimal-shortcut-5-1.json", "sha256": "742191d9e2c317c7c2e8776e09b96b6ab3b3bdf9099f7a96e47aeab6fc339b53", "crlf": true} -->
 
-```json
+```text
 [
  {
   "costs": [

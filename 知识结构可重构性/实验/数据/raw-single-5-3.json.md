@@ -6,7 +6,7 @@
 
 <!-- hust-inverse {"name": "data/raw-single-5-3.json", "sha256": "86b59e84b3db7a424214dd9e12a130dbf4980a1d89de7d99fad9af6ff02a3ac2", "compact": true} -->
 
-```json
+```text
 {
   "P": ["p0", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p19", "u", "v", "w"],
   "reps": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],

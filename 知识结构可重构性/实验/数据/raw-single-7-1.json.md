@@ -6,7 +6,7 @@
 
 <!-- hust-inverse {"name": "data/raw-single-7-1.json", "sha256": "65c4dccfa85f11e024f21d43a78b7490bae05913993890608962f1326dc59ce2", "compact": true} -->
 
-```json
+```text
 {
   "P": [
   "p0",
